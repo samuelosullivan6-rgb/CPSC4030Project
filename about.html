@@ -43,6 +43,25 @@
       <li><b>Details:</b> click a path in C to open its lineage in D, then hover branches to see their paths.</li>
     </ol>
 
+    <h3>Every control, and what it does</h3>
+    <table>
+      <tr><th>Control</th><th>Where</th><th>What it does</th></tr>
+      <tr><td>Cell-line buttons (MCF10A, HEK293T, MDA-MB-231, U87)</td><td>Header</td><td>Hide or show a cell line in every view</td></tr>
+      <tr><td>Sequence menu, or click a line in A or a row label in B</td><td>Header, A, B</td><td>Select one video everywhere; its cell paths load in C</td></tr>
+      <tr><td>Reset</td><td>Header</td><td>Clear every selection and filter (default: MCF10A F102, lineage 1592)</td></tr>
+      <tr><td>Hover</td><td>A, B, C, D, E, F</td><td>Tooltip with the numbers; in A and B, the same moment is marked in both</td></tr>
+      <tr><td>Drag across the time axis</td><td>B</td><td>Show only the part of each path inside that time window in C</td></tr>
+      <tr><td>Raw positions checkbox</td><td>C</td><td>Switch between raw and stage-shift-corrected paths</td></tr>
+      <tr><td>Click a path</td><td>C</td><td>Open that cell's family tree in D</td></tr>
+      <tr><td>Lineage menu</td><td>D</td><td>Pick a family tree by size</td></tr>
+      <tr><td>Hover a branch</td><td>D</td><td>Light up that cell's path in C and its time span in B</td></tr>
+      <tr><td>Drag across the speed axis</td><td>E</td><td>Color only the cells in that speed range in C</td></tr>
+      <tr><td>Click an outlier dot</td><td>E</td><td>Open that cell's family tree in D</td></tr>
+      <tr><td>Click a colored bar segment, or the endings menu</td><td>F</td><td>Show only cells with that ending in C, with a mark where each one ends</td></tr>
+    </table>
+    <p>Every selection is saved in the page address, so a view can be bookmarked or shared. Menus and row labels also work
+      with the keyboard (Tab, then Enter).</p>
+
     <h2>Links</h2>
     <ul>
       <li>Code: <a href="https://github.com/samuelosullivan6-rgb/CPSC4030Project">github.com/samuelosullivan6-rgb/CPSC4030Project</a></li>

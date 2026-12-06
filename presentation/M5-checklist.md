@@ -4,9 +4,9 @@ Submit on GitHub + Slack. Graded on: process book, solution, implementation, pre
 
 | # | Deliverable | Status | Owner | What's left |
 |---|---|---|---|---|
-| 1 | **Final website + code** | Done, live on GitHub Pages | Samuel | Embed the screencast (step 3b), final check, push |
-| 2 | **Process book** (`process-book.html`) | Drafted, 3 yellow boxes left | Everyone | See "Process book to-dos" below |
-| 3 | **Screencast** (3–5 min, narrated, on YouTube/Vimeo, embedded) | Script ready: `presentation/screencast-script.md` | All three record; ____ edits + uploads | Record, upload, embed |
+| 1 | **Final website + code** | Done, live on GitHub Pages | Samuel | Final check |
+| 2 | **Process book** (`process-book.html`) | Done: all sections written, no yellow boxes left | Everyone | Read it through once before submitting |
+| 3 | **Screencast** (3–5 min, narrated, on YouTube/Vimeo, embedded) | Done: on YouTube and embedded on the About page | Mir | — |
 | 4 | **AI prompt history** | Done: `ai-history/` + AI-use section of the process book | Samuel | Add a session 5 file at the end if wanted |
 | 5 | **Peer assessment** | Not started | **Each person, individually** | Each person sends the professor a private Slack message assessing teammates and themselves. Not part of the repo. |
 
@@ -43,7 +43,7 @@ used no AI tools, which the README and the process book both say.
 
 ## Before submitting
 
-- [ ] All yellow `todo` boxes gone from `process-book.html`
+- [x] All yellow `todo` boxes gone from `process-book.html`
 - [ ] Video plays on the live About page
 - [ ] Site loads in a private window; Reset works; no console errors
 - [ ] Instructor (GitHub `IuricichF`) is a collaborator on the repo

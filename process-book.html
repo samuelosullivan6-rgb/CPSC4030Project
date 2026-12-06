@@ -22,9 +22,6 @@
     <h1>Process Book</h1>
     <p class="meta">Levi Dyer, Mir Patel, Samuel Sullivan · CPSC 4030-001 Data Visualization · Fall 2026</p>
 
-    <p class="todo"><b>Final-delivery draft.</b> Yellow boxes like this one mark what the team still has to fill in or
-      check before submitting on Dec 10. Delete each box once it is done.</p>
-
     <h2>1. Overview and motivation</h2>
     <p>We picked <b>Use Case 1: Explore Cell Behavior</b>, using only the ground-truth tracks (Dataset 1). We chose it
       because we wanted the project to be about what the cells are doing rather than about scoring tracking models,
@@ -263,13 +260,22 @@
         both brushes can also be set from the page URL.</li>
     </ul>
 
-    <h2>7. Milestone 4 presentation</h2>
-    <p>On Dec 1/3 we gave a five-minute live demo: one title slide, then the site. One speaker introduced the use case
-      and the questions, one explained the layout (overview on top, all 25 videos compared on shared rows below), and one
-      drove the interactions. Rehearsing it showed that a first-time viewer needs the stage-shift story before anything
-      else makes sense, so the screencast leads with it.</p>
-    <p class="todo"><b>Team to write:</b> questions and feedback we got in class (and at the Milestone 3 checkpoint),
-      and what we changed because of them. If nothing changed, say why.</p>
+    <h2>7. Milestone 4 presentation and feedback</h2>
+    <p>For Milestone 4 we gave a five-minute live demo: one title slide, then the site. One speaker introduced the use case
+      and the questions, one explained the layout (one selected video on top, all 25 videos compared on shared rows below),
+      and one drove the interactions.</p>
+    <h3>Feedback we got</h3>
+    <p>The professor asked us to show more of how the website works: what the buttons and controls do and how someone
+      would actually use it, not just what the charts show.</p>
+    <h3>What we changed</h3>
+    <ul>
+      <li><b>The screencast includes a tour of the site.</b> Right after the takeaway, it walks through the six views, what
+        each one answers, and the three ways to interact (click to select, drag to filter, hover for details). The demo
+        that follows uses the buttons on screen: the raw-positions toggle, the time and speed ranges, the ending filter,
+        and Reset.</li>
+      <li><b>The About page explains every control.</b> Besides the three-step "how to use" list, it now has a table of
+        every button, menu, drag and hover, where it is, and what it does.</li>
+    </ul>
 
     <h2>8. Evaluation</h2>
     <h3>What we learned about the data</h3>
@@ -281,7 +287,7 @@
         MDA-MB-231 the slowest (12.0), and their fields are consistent (field medians 24–27 and 11–14). MCF10A (16–25) and
         HEK293T (11–19) vary much more from field to field, so a single number per line hides real differences there.</li>
       <li><b>Some cultures barely grow.</b> MDA-MB-231 F3/F4 and U87 F4 end with about as many cells as they started with,
-        while MCF10A fields grow 15–76×. MCF10A F108 has no annotated cells until 61 h. These are worth checking before
+        and U87 F3 grows only 1.4×, while MCF10A fields grow 15–76×. These four get a "slow" label in view A. MCF10A F108 has no annotated cells until 61 h. These are worth checking before
         anyone pools all fields of a line.</li>
       <li><b>How cells end depends on the line.</b> Most U87 segments end by leaving the image (45–67%), which fits a fast,
         spreading line. MDA-MB-231 and U87 also have the most tracks lost mid-image (20–31%); the data can't tell us
@@ -308,8 +314,6 @@
       <li>Keyboard control of the two brushes (they can be set from the URL, but not without a mouse).</li>
       <li>Linking the "lost mid-image" cells to the raw images, so a viewer could tell a death from an annotation gap.</li>
     </ul>
-    <p class="todo"><b>Team to check:</b> read this section, change anything you disagree with, and add your own takeaways.</p>
-
     <h2>AI use</h2>
     <p>The only AI tool used in this project was <b>Claude</b> (Anthropic), an Opus-class model, through the Claude Code
       desktop app. Samuel used it in every milestone. Levi Dyer and Mir Patel did not use any AI tools.
