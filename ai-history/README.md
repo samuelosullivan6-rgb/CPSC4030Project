@@ -13,7 +13,6 @@ One file per milestone. Each file keeps only the most important exchanges: our p
 | [02-milestone2-real-data.md](02-milestone2-real-data.md) | 2 · Real data | Wrote the data-processing and plotting scripts, drafted a structure for the report, ran a design review and applied its fixes |
 | [03-milestone3-d3-site.md](03-milestone3-d3-site.md) | 3 · D3 website | Generated the D3 dashboard, the JSON export and the process-book draft; ran a design review; recommended options for the two open design decisions |
 | [04-milestone4-presentation.md](04-milestone4-presentation.md) | 4 · Presentation | Drafted and simplified the speaker script and checked it against the live site |
-| *05 (to add)* | 5 · Final delivery | Drafted the Evaluation and AI-use sections of the process book, the screencast script, and these transcripts |
 
 ## How we used the output overall
 
