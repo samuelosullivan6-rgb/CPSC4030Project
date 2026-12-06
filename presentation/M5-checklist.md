@@ -8,7 +8,7 @@ Submit on GitHub + Slack. Graded on: process book, solution, implementation, pre
 | 2 | **Process book** (`process-book.html`) | Drafted, 3 yellow boxes left | Everyone | See "Process book to-dos" below |
 | 3 | **Screencast** (3–5 min, narrated, on YouTube/Vimeo, embedded) | Script ready: `presentation/screencast-script.md` | All three record; ____ edits + uploads | Record, upload, embed |
 | 4 | **AI prompt history** | Done: `ai-history/` + AI-use section of the process book | Samuel | Add a session 5 file at the end if wanted |
-| 5 | **Peer assessment** | Not started | **Each person, individually** | Fill in the course's peer-assessment form yourself. Don't share answers. |
+| 5 | **Peer assessment** | Not started | **Each person, individually** | Each person sends the professor a private Slack message assessing teammates and themselves. Not part of the repo. |
 
 ## Suggested split
 

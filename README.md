@@ -6,6 +6,7 @@ behavior in ground-truth cell-tracking videos (Use Case 1).
 Team: Levi Dyer, Mir Patel, Samuel Sullivan
 
 - **Website:** https://samuelosullivan6-rgb.github.io/CPSC4030Project/ 
+- **Screencast:** https://www.youtube.com/watch?v=AZIOU36PBBg (also embedded on the About page)
 - **Process book:** `process-book.html`
 - **Presentation demo script:** `presentation/demo-script.md`
 
@@ -15,6 +16,7 @@ Team: Levi Dyer, Mir Patel, Samuel Sullivan
 |---|---|
 | `index.html` | the dashboard (views A–F) |
 | `process-book.html`, `about.html` | process book; project summary + screencast embed |
+| `ai-history/` | AI prompt history (Claude transcripts, one per milestone) |
 | `js/main.js` | app state and linking between views |
 | `js/views/*.js` | one file per view: growth (A), shift (B), map (C), tree (D), speed (E), endings (F) |
 | `data/overview.json` | per-frame series and per-segment table for every sequence |
@@ -22,7 +24,7 @@ Team: Levi Dyer, Mir Patel, Samuel Sullivan
 | `scripts/pipeline/derive.py` | reads the raw ground-truth CSVs and derives per-frame, per-segment and per-lineage tables (stage-shift flags, drift correction, endings) |
 | `scripts/pipeline/figs_*.py` | the Milestone 2 static figures (final and failed designs) |
 | `scripts/export_data.py` | turns the derived tables into the JSON in `data/` |
-| `presentation/` | Milestone 4 demo script |
+| `presentation/` | Milestone 4 demo scripts, Milestone 5 screencast script and checklist |
 | `img/process/` | figures for the process book |
 
 ## Run locally

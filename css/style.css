@@ -144,6 +144,7 @@ body.loading #dash { opacity: 0.4; }
 .page .tag.keep { background: #dcefe2; color: #1f6b3d; }
 .page .video { aspect-ratio: 16 / 9; background: #eee; display: grid; place-items: center; color: var(--muted); border: 1px dashed #aaa; }
 .page .video iframe { width: 100%; height: 100%; border: 0; }
+.page .video:has(iframe) { border: 0; background: #000; }
 .page-top { position: sticky; top: 0; z-index: 2; }
 @media (max-width: 700px) { .page .pair { grid-template-columns: 1fr; } }
 

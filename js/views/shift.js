@@ -1,5 +1,5 @@
 // View B — stage-shift timeline: sequences x time heatmap of the shared movement of all cells.
-import { COL, TEXT_COL, RED, DARK_RED, short, lineOf, hours, box, showTip, hideTip, matrixRows, groupBreaks, fmt1, MAX_HOURS, describe, rowFont } from "../common.js?v=20261117e";
+import { COL, TEXT_COL, RED, DARK_RED, short, lineOf, hours, box, showTip, hideTip, matrixRows, groupBreaks, fmt1, MAX_HOURS, describe, rowFont } from "../common.js?v=202612061218";
 
 const VMAX = 120; // px; larger shifts share the darkest color
 const color = d3.scaleLinear([0, 30, 60, 90, VMAX], ["#ffffff", "#f3d3cf", "#e0806f", "#c8322b", "#7a1410"]).clamp(true);
